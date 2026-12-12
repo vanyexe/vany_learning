@@ -8,12 +8,10 @@
 # cgpa = 7.29
 # isStudent = True
 
+# ---Datatypes---
 # print(type(name))
 # print(type(age))
 # print(type(cgpa))
 # print(type(isStudent))
 
-# ---Input---
-# name = input("Enter your name: ")
-# print("It's", name) # concatenation
 
